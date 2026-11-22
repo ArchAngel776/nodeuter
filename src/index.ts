@@ -15,7 +15,8 @@ import type ReadQueryBuilder from "@/api/database/query/ReadQueryBuilder"
 import type
 {
   ConditionBlockReadQueryBuilder,
-  ConditionsReadQueryBuilder
+  ConditionsReadQueryBuilder,
+  SortingFieldsReadQueryBuilder
 } from "@/api/database/query/ReadQueryBuilder"
 import type Transaction from "@/api/database/Transaction"
 import Command from "@/Command"
@@ -61,6 +62,7 @@ import type
   RegisteredCommandConstructor
 } from "@/modules/commands/CommandRegister"
 import { Option } from "@/decorators/field/Option"
+import { ASC, DESC } from "@/data/database/query/SortingFields"
 
 export
 {
@@ -85,7 +87,9 @@ export
   Argument,
   Exception,
   Except,
-  Option
+  Option,
+  ASC,
+  DESC
 }
 
 export type
@@ -96,6 +100,7 @@ export type
   ReadQueryBuilder,
   ConditionBlockReadQueryBuilder,
   ConditionsReadQueryBuilder,
+  SortingFieldsReadQueryBuilder,
   PostgreSQLConfig,
   Transaction,
   ClassMethodContext,
