@@ -18,7 +18,7 @@
     "lint": "eslint . --ext .ts",
     "typecheck": "tsc --noEmit"
   },
-  "packageManager": "yarn@4.9.2",
+  "packageManager": "yarn@4.19.0",
   "devDependencies": {
     "@babel/cli": "^7.28.6",
     "@babel/core": "^7.29.0",
