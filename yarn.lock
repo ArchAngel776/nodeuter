@@ -3567,7 +3567,7 @@ __metadata:
     pg: "npm:^8.20.0"
     pg-query-stream: "npm:^4.16.0"
     ts-node: "npm:^10.9.2"
-    tsc-alias: "npm:^1.8.17"
+    tsc-alias: "npm:^1.9.12"
     typescript: "npm:^6.0.3"
   languageName: unknown
   linkType: soft
@@ -4442,9 +4442,9 @@ __metadata:
   languageName: node
   linkType: hard
 
-"tsc-alias@npm:^1.8.17":
-  version: 1.8.17
-  resolution: "tsc-alias@npm:1.8.17"
+"tsc-alias@npm:^1.9.12":
+  version: 1.9.12
+  resolution: "tsc-alias@npm:1.9.12"
   dependencies:
     chokidar: "npm:^3.5.3"
     commander: "npm:^9.0.0"
@@ -4455,7 +4455,7 @@ __metadata:
     plimit-lit: "npm:^1.2.6"
   bin:
     tsc-alias: dist/bin/index.js
-  checksum: 10c0/024301d25e48917da2b11bd92683fdf62c9c9603eb711937f0aa8e24df0d988290a4f5e94ac91b77601ea36335bf4ab5637944c47755df82a2a0cf95720d5c0f
+  checksum: 10c0/546682426342407a8b5004aa1013eb9717a9ca3a5948e6326a8a89fe5ae88299d8b5f079dcd6eb9b0225aa1fadae95702b375071b012792a616e4de835b78e06
   languageName: node
   linkType: hard
 
