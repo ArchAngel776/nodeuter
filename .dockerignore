@@ -1,0 +1,9 @@
+.git
+node_modules
+dist
+@types
+.yarn/cache
+.yarn/install-state.gz
+.env
+.env.*
+*.log
