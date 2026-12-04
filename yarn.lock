@@ -1847,13 +1847,13 @@ __metadata:
   languageName: node
   linkType: hard
 
-"babel-plugin-typescript-path-aliases@npm:^1.1.3":
-  version: 1.1.3
-  resolution: "babel-plugin-typescript-path-aliases@npm:1.1.3"
+"babel-plugin-typescript-path-aliases@npm:^2.0.1":
+  version: 2.0.1
+  resolution: "babel-plugin-typescript-path-aliases@npm:2.0.1"
   dependencies:
-    get-root-path: "npm:^2.0.2"
-    glob: "npm:^9.3.0"
-  checksum: 10c0/9c598ae857d1f148aae934af5e87daf06fa834f5dfbf9d721e1dfe79f01536f1154e25a305ab8ce8cae3bedbcc45a9cda7e3a33b1285316f3f23ea3f5c7b0470
+    get-root-path: "npm:^3.0.1"
+    glob: "npm:^13.0.6"
+  checksum: 10c0/c6e76c3a7c3d55b1f8054234d9dc33afab2163587d2e614ee111bfad3efb2e1a7d462589927e465d66c8d917abcf0a97c21bcebcb9309c12d21ce94e28699faa
   languageName: node
   linkType: hard
 
@@ -1901,15 +1901,6 @@ __metadata:
     balanced-match: "npm:^1.0.0"
     concat-map: "npm:0.0.1"
   checksum: 10c0/b6fdac832bc4e36a753658c9ed052c2e1a2be221763b002df25d1efbf7d21724334e726a6cd5eadc72a4b19ec3efb632d629cc003bc9c62f7af7a7915ffa4385
-  languageName: node
-  linkType: hard
-
-"brace-expansion@npm:^2.0.1":
-  version: 2.1.8
-  resolution: "brace-expansion@npm:2.1.8"
-  dependencies:
-    balanced-match: "npm:^1.0.0"
-  checksum: 10c0/72e79fbb273a10ec3d01f45a09a4fb08344f1bac88477a1664401cd1b7730887e755a094b012a2487e3007ad73bef5fa54efb25aef389d7f41268cb137b857d8
   languageName: node
   linkType: hard
 
@@ -2697,14 +2688,14 @@ __metadata:
   languageName: node
   linkType: hard
 
-"get-root-path@npm:^2.0.2":
-  version: 2.0.2
-  resolution: "get-root-path@npm:2.0.2"
+"get-root-path@npm:^3.0.1":
+  version: 3.0.1
+  resolution: "get-root-path@npm:3.0.1"
   dependencies:
     app-root-path: "npm:^2.0.1"
     bluebird: "npm:^3.4.7"
     mad-logs: "npm:^3.1.1"
-  checksum: 10c0/85d9b7dd21575390ca36426fed6719f4bd8cd1c1d33a5daf774ba1a38b1bdb825be378f3067e6a7e205748e35937db21799ee85480c76364e83e94343d9d342d
+  checksum: 10c0/da85cb293e576ed477979825666fbc90ed417e34b77026ca4efb4ccf87171478baaf28cf56919a81fafb1341646e0ffb4275bd109ee23d5584b2bf8679386731
   languageName: node
   linkType: hard
 
@@ -2746,6 +2737,17 @@ __metadata:
   languageName: node
   linkType: hard
 
+"glob@npm:^13.0.6":
+  version: 13.0.7
+  resolution: "glob@npm:13.0.7"
+  dependencies:
+    minimatch: "npm:^10.2.2"
+    minipass: "npm:^7.1.3"
+    path-scurry: "npm:^2.0.2"
+  checksum: 10c0/e32f4b9029a28f2b2d3610a55758fef37aa9c7098a5ba118628a5332eddd5299c7261d09ed9812e35afac117bc5f1f528ea3a8f4df2d941e38e0bc4f169221f8
+  languageName: node
+  linkType: hard
+
 "glob@npm:^7.1.3, glob@npm:^7.2.0":
   version: 7.2.3
   resolution: "glob@npm:7.2.3"
@@ -2757,18 +2759,6 @@ __metadata:
     once: "npm:^1.3.0"
     path-is-absolute: "npm:^1.0.0"
   checksum: 10c0/65676153e2b0c9095100fe7f25a778bf45608eeb32c6048cf307f579649bcc30353277b3b898a3792602c65764e5baa4f643714dfbdfd64ea271d210c7a425fe
-  languageName: node
-  linkType: hard
-
-"glob@npm:^9.3.0":
-  version: 9.3.5
-  resolution: "glob@npm:9.3.5"
-  dependencies:
-    fs.realpath: "npm:^1.0.0"
-    minimatch: "npm:^8.0.2"
-    minipass: "npm:^4.2.4"
-    path-scurry: "npm:^1.6.1"
-  checksum: 10c0/2f6c2b9ee019ee21dc258ae97a88719614591e4c979cb4580b1b9df6f0f778a3cb38b4bdaf18dfa584637ea10f89a3c5f2533a5e449cf8741514ad18b0951f2e
   languageName: node
   linkType: hard
 
@@ -3332,10 +3322,10 @@ __metadata:
   languageName: node
   linkType: hard
 
-"lru-cache@npm:^10.2.0":
-  version: 10.4.3
-  resolution: "lru-cache@npm:10.4.3"
-  checksum: 10c0/ebd04fbca961e6c1d6c0af3799adcc966a1babe798f685bb84e6599266599cd95d94630b10262f5424539bc4640107e8a33aa28585374abf561d30d16f4b39fb
+"lru-cache@npm:^11.0.0":
+  version: 11.5.4
+  resolution: "lru-cache@npm:11.5.4"
+  checksum: 10c0/695efc15b42b4e2bf7871dc4b326bad1d85b87c05a32175ccfa2813685db417a2b65fe4677c410d0cd86954c0673cab658c0228b4509890b8157dfa2de02e95f
   languageName: node
   linkType: hard
 
@@ -3423,23 +3413,7 @@ __metadata:
   languageName: node
   linkType: hard
 
-"minimatch@npm:^8.0.2":
-  version: 8.0.7
-  resolution: "minimatch@npm:8.0.7"
-  dependencies:
-    brace-expansion: "npm:^2.0.1"
-  checksum: 10c0/46d9dee24174f8a9eadec97ba36cba2e63f1fff8b36324e1825229bd9307ffee7ffd2f5a2749b29ba796eda877cd9c1687f9d1b399a10b290346561f2a8145f8
-  languageName: node
-  linkType: hard
-
-"minipass@npm:^4.2.4":
-  version: 4.2.8
-  resolution: "minipass@npm:4.2.8"
-  checksum: 10c0/4ea76b030d97079f4429d6e8a8affd90baf1b6a1898977c8ccce4701c5a2ba2792e033abc6709373f25c2c4d4d95440d9d5e9464b46b7b76ca44d2ce26d939ce
-  languageName: node
-  linkType: hard
-
-"minipass@npm:^5.0.0 || ^6.0.2 || ^7.0.0, minipass@npm:^7.0.4, minipass@npm:^7.1.2":
+"minipass@npm:^7.0.4, minipass@npm:^7.1.2, minipass@npm:^7.1.3":
   version: 7.1.3
   resolution: "minipass@npm:7.1.3"
   checksum: 10c0/539da88daca16533211ea5a9ee98dc62ff5742f531f54640dd34429e621955e91cc280a91a776026264b7f9f6735947629f920944e9c1558369e8bf22eb33fbb
@@ -3519,7 +3493,7 @@ __metadata:
     "@types/pg": "npm:^8"
     "@typescript-eslint/eslint-plugin": "npm:^8.59.0"
     "@typescript-eslint/parser": "npm:^8.59.0"
-    babel-plugin-typescript-path-aliases: "npm:^1.1.3"
+    babel-plugin-typescript-path-aliases: "npm:^2.0.1"
     eslint: "npm:^8.57.1"
     pg: "npm:^8.20.0"
     pg-query-stream: "npm:^4.16.0"
@@ -3664,13 +3638,13 @@ __metadata:
   languageName: node
   linkType: hard
 
-"path-scurry@npm:^1.6.1":
-  version: 1.11.1
-  resolution: "path-scurry@npm:1.11.1"
+"path-scurry@npm:^2.0.2":
+  version: 2.0.2
+  resolution: "path-scurry@npm:2.0.2"
   dependencies:
-    lru-cache: "npm:^10.2.0"
-    minipass: "npm:^5.0.0 || ^6.0.2 || ^7.0.0"
-  checksum: 10c0/32a13711a2a505616ae1cc1b5076801e453e7aae6ac40ab55b388bb91b9d0547a52f5aaceff710ea400205f18691120d4431e520afbe4266b836fadede15872d
+    lru-cache: "npm:^11.0.0"
+    minipass: "npm:^7.1.2"
+  checksum: 10c0/b35ad37cf6557a87fd057121ce2be7695380c9138d93e87ae928609da259ea0a170fac6f3ef1eb3ece8a068e8b7f2f3adf5bb2374cf4d4a57fe484954fcc9482
   languageName: node
   linkType: hard
 
