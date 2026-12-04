@@ -23,8 +23,21 @@ yarn build
 yarn dev
 ```
 
-When using Docker for Node tooling:
+Use the project's Docker image for Node tooling. It includes Node.js 26
+and Corepack with Yarn enabled. Corepack downloads the Yarn version pinned in
+the mounted project's `package.json` when first needed:
 
 ```sh
-docker run --rm -u "$(id -u):$(id -g)" -v "$PWD:/app" -w /app node:latest corepack yarn build
+docker build -t nodeuter:dev .
+docker run --rm -u "$(id -u):$(id -g)" -v "$PWD:/workspace" -w /workspace nodeuter:dev yarn install --immutable
+docker run --rm -u "$(id -u):$(id -g)" -v "$PWD:/workspace" -w /workspace nodeuter:dev yarn build
 ```
+
+Choose the mounted repository, working directory, and command when running
+the container. For development:
+
+```sh
+docker run --rm --init -u "$(id -u):$(id -g)" -v "$PWD:/workspace" -w /workspace nodeuter:dev yarn dev
+```
+
+Rebuild the image after changing `Dockerfile`.
