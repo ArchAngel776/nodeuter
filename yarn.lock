@@ -3569,6 +3569,8 @@ __metadata:
     ts-node: "npm:^10.9.2"
     tsc-alias: "npm:^1.9.12"
     typescript: "npm:^6.0.3"
+  bin:
+    nodeuter: bin/cli.js
   languageName: unknown
   linkType: soft
 
